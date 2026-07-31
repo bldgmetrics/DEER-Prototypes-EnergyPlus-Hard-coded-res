@@ -1,0 +1,7 @@
+skip,case_name,:vfd_curve_name,:supplyfan_total_eff,:motor_eff,:cooling_coil_cop,:cooling_coil_cop2,:coil_type,:hvac_type,:heating_coil_cop,:burner_eff
+,SFC rDXHP Base,,0.12,0.24,3.23,,,unitary_system,2.05,
+,SFC rDXHP Measure,,0.12,0.24,4.068010076,,,unitary_system,2.45508982,
+,SFC rDXEH Base,,0.12,0.24,3.23,,,unitary_system,1,
+,SFC rDXEH Measure,,0.12,0.24,4.068010076,,,unitary_system,1.213592233,
+,SFC rDXWP Base,,0.12,0.24,3.653846154,,,unitary_system,3.889943074,
+,SFC rDXWP Measure,,0.12,0.24,4.601821352,,,unitary_system,4.720804701,
